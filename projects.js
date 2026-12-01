@@ -12,7 +12,7 @@ window.GITHUB_PROJECTS = [
       "VeeValidate",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Yaasta-Car-Services"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Yaasta-Car-Services"
   },
   {
     "name": "Ideal-Stores-Dashboard",
@@ -27,7 +27,7 @@ window.GITHUB_PROJECTS = [
       "Element Plus",
       "ApexCharts"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Ideal-Stores-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Ideal-Stores-Dashboard"
   },
   {
     "name": "Sadr-Dashboard",
@@ -42,7 +42,7 @@ window.GITHUB_PROJECTS = [
       "TipTap",
       "ApexCharts"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Sadr-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Sadr-Dashboard"
   },
   {
     "name": "Portfolio-3D",
@@ -56,7 +56,7 @@ window.GITHUB_PROJECTS = [
       "SEO",
       "EN/AR"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Portfolio-3D"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Portfolio-3D"
   },
   {
     "name": "books",
@@ -71,7 +71,7 @@ window.GITHUB_PROJECTS = [
       "PDF",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/books"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/books"
   },
   {
     "name": "El-Doc",
@@ -85,7 +85,7 @@ window.GITHUB_PROJECTS = [
       "VueUse",
       "VeeValidate"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/El-Doc"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/El-Doc"
   },
   {
     "name": "Goat-Dashboard",
@@ -100,7 +100,7 @@ window.GITHUB_PROJECTS = [
       "Element Plus",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Goat-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Goat-Dashboard"
   },
   {
     "name": "POS-ERP-System-Dashboard",
@@ -115,7 +115,7 @@ window.GITHUB_PROJECTS = [
       "PDF",
       "QR"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/POS-ERP-System-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/POS-ERP-System-Dashboard"
   },
   {
     "name": "Book-Dashboard",
@@ -130,7 +130,7 @@ window.GITHUB_PROJECTS = [
       "Quill",
       "ApexCharts"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Book-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Book-Dashboard"
   },
   {
     "name": "Sadr",
@@ -145,7 +145,7 @@ window.GITHUB_PROJECTS = [
       "Swiper",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Sadr"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Sadr"
   },
   {
     "name": "Portfolio",
@@ -159,7 +159,7 @@ window.GITHUB_PROJECTS = [
       "EN/AR",
       "Responsive"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Portfolio"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Portfolio"
   },
   {
     "name": "Sherossa-Dashboard",
@@ -174,7 +174,7 @@ window.GITHUB_PROJECTS = [
       "Element Plus",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Sherossa-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Sherossa-Dashboard"
   },
   {
     "name": "Spoofing-Dashboard",
@@ -189,7 +189,7 @@ window.GITHUB_PROJECTS = [
       "VueUse",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Spoofing-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Spoofing-Dashboard"
   },
   {
     "name": "Megatron",
@@ -204,7 +204,7 @@ window.GITHUB_PROJECTS = [
       "Motion",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Megatron"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Megatron"
   },
   {
     "name": "Shelter-Dashboard",
@@ -219,7 +219,7 @@ window.GITHUB_PROJECTS = [
       "Google Maps",
       "ApexCharts"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Shelter-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Shelter-Dashboard"
   },
   {
     "name": "EL-Doc-Dashboard",
@@ -234,7 +234,7 @@ window.GITHUB_PROJECTS = [
       "Element Plus",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/EL-Doc-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/EL-Doc-Dashboard"
   },
   {
     "name": "comics-dashboard",
@@ -249,7 +249,7 @@ window.GITHUB_PROJECTS = [
       "ApexCharts",
       "Content"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/comics-dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/comics-dashboard"
   },
   {
     "name": "Car-Services-Dashboard",
@@ -264,7 +264,7 @@ window.GITHUB_PROJECTS = [
       "Google Maps",
       "ApexCharts"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Car-Services-Dashboard"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Car-Services-Dashboard"
   },
   {
     "name": "Shahin",
@@ -279,7 +279,7 @@ window.GITHUB_PROJECTS = [
       "Motion",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Shahin"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Shahin"
   },
   {
     "name": "Ideal-Stores",
@@ -294,7 +294,7 @@ window.GITHUB_PROJECTS = [
       "VeeValidate",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/Ideal-Stores"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Ideal-Stores"
   },
   {
     "name": "comics",
@@ -309,6 +309,6 @@ window.GITHUB_PROJECTS = [
       "Sitemap",
       "Tailwind"
     ],
-    "url": "https://github.com/mahmoudDeveloperM/comics"
+    "url": "https://github.com/MahmoudAbdalrhmanMohamed/comics"
   }
 ];

@@ -4,7 +4,7 @@ This version keeps the 3D identity while improving portfolio usability.
 
 ## Project UX
 - Featured CV projects are shown first for recruiter scanning.
-- Every public repository found under `mahmoudDeveloperM` is included in the GitHub project library (21 repositories).
+- Every public repository found under `MahmoudAbdalrhmanMohamed` is included in the GitHub project library (21 repositories).
 - Added search across repository names, descriptions, categories, and stack tags.
 - Added filters for Nuxt Apps, Dashboards, and Portfolios.
 - Added result counts, empty state, clear-search action, responsive cards, keyboard-friendly controls, and reduced-motion support.

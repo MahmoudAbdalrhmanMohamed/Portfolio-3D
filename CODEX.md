@@ -1,6 +1,6 @@
 # Portfolio 3D — Full Stack Refresh
 
-This package is an updated local version of `mahmoudDeveloperM/Portfolio-3D`.
+This package is an updated local version of `MahmoudAbdalrhmanMohamed/Portfolio-3D`.
 
 ## Main changes
 - Repositioned from frontend-only to Full Stack Developer.
