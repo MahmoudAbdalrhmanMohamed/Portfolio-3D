@@ -71,7 +71,7 @@ window.GITHUB_PROJECTS = [
       "PDF",
       "Tailwind"
     ],
-    "url": "https://github.com/MahmoudAbdalrhmanMohamed/books"
+    "url": "https://github.com/mahmoudDeveloperM/books"
   },
   {
     "name": "El-Doc",
@@ -145,7 +145,7 @@ window.GITHUB_PROJECTS = [
       "Swiper",
       "Tailwind"
     ],
-    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Sadr"
+    "url": "https://github.com/mahmoudDeveloperM/Sadr"
   },
   {
     "name": "Portfolio",
@@ -204,7 +204,7 @@ window.GITHUB_PROJECTS = [
       "Motion",
       "Tailwind"
     ],
-    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Megatron"
+    "url": "https://github.com/mahmoudDeveloperM/Megatron"
   },
   {
     "name": "Shelter-Dashboard",
@@ -249,7 +249,7 @@ window.GITHUB_PROJECTS = [
       "ApexCharts",
       "Content"
     ],
-    "url": "https://github.com/MahmoudAbdalrhmanMohamed/comics-dashboard"
+    "url": "https://github.com/mahmoudDeveloperM/comics-dashboard"
   },
   {
     "name": "Car-Services-Dashboard",
@@ -279,7 +279,7 @@ window.GITHUB_PROJECTS = [
       "Motion",
       "Tailwind"
     ],
-    "url": "https://github.com/MahmoudAbdalrhmanMohamed/Shahin"
+    "url": "https://github.com/mahmoudDeveloperM/Shahin"
   },
   {
     "name": "Ideal-Stores",
@@ -309,6 +309,6 @@ window.GITHUB_PROJECTS = [
       "Sitemap",
       "Tailwind"
     ],
-    "url": "https://github.com/MahmoudAbdalrhmanMohamed/comics"
+    "url": "https://github.com/mahmoudDeveloperM/comics"
   }
 ];
