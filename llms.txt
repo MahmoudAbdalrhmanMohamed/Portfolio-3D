@@ -1,0 +1,19 @@
+# Mahmoud Abdelrahman — 3D Full-Stack Portfolio
+
+> An interactive 3D portfolio for Mahmoud Abdelrahman, a full-stack developer in Egypt working with Vue, Nuxt, NestJS and Node.js, and the author of the Resux resumable web framework.
+
+## Pages
+
+- [3D portfolio](https://mahmoudabdalrhmanmohamed.github.io/Portfolio-3D/): projects, capabilities, experience and contact, with an English/Arabic toggle.
+
+## Key facts
+
+- Full-stack developer based in Giza, Egypt.
+- Author of Resux (npm `resuxjs`); docs at https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+- Open to full-time roles and freelance work.
+
+## Elsewhere
+
+- Main portfolio: https://mahmoudabdalrhmanmohamed.github.io/Portfolio/
+- GitHub: https://github.com/MahmoudAbdalrhmanMohamed
+- npm: https://www.npmjs.com/package/resuxjs
