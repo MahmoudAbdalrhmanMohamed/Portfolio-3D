@@ -9,7 +9,7 @@
 ## Key facts
 
 - Full-stack developer based in Giza, Egypt.
-- Author of Resux (npm `resuxjs`); docs at https://mahmoudabdalrhmanmohamed.github.io/resux-docs/
+- Author of Resux (npm `resuxjs`); docs at https://resux-docs.vercel.app/
 - Open to full-time roles and freelance work.
 
 ## Elsewhere
