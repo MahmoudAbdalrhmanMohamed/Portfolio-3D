@@ -4,7 +4,7 @@
 
 ## Pages
 
-- [3D portfolio](https://mahmoudabdalrhmanmohamed.github.io/Portfolio-3D/): projects, capabilities, experience and contact, with an English/Arabic toggle.
+- [3D portfolio](https://mahmoud-abdelrahman-3d.vercel.app/): projects, capabilities, experience and contact, with an English/Arabic toggle.
 
 ## Key facts
 
@@ -14,6 +14,6 @@
 
 ## Elsewhere
 
-- Main portfolio: https://mahmoudabdalrhmanmohamed.github.io/Portfolio/
+- Main portfolio: https://mahmoud-abdelrahman.vercel.app/
 - GitHub: https://github.com/MahmoudAbdalrhmanMohamed
 - npm: https://www.npmjs.com/package/resuxjs

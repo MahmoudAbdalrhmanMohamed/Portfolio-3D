@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mahmoudabdalrhmanmohamed.github.io/Portfolio-3D/sitemap.xml
+Sitemap: https://mahmoud-abdelrahman-3d.vercel.app/sitemap.xml
